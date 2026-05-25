@@ -1,0 +1,29 @@
+SecretCarousel Software License
+
+Copyright (c) 2026 Tyga.Cloud Ltd
+Company number 14643275, England and Wales
+
+Permission is granted to use this software in connection with the
+SecretCarousel service (https://secretcarousel.com) subject to the
+following conditions:
+
+1. You may install, copy, and use this software solely to interact with
+   the SecretCarousel API using a valid API key (prefix: sc_).
+
+2. You may NOT modify, reverse-engineer, decompile, or create derivative
+   works of this software.
+
+3. You may NOT redistribute this software outside of the npm package
+   registry or the official SecretCarousel documentation.
+
+4. This software is provided "AS IS" without warranty of any kind,
+   express or implied, including but not limited to warranties of
+   merchantability, fitness for a particular purpose, and noninfringement.
+
+5. In no event shall Tyga.Cloud Ltd be liable for any claim, damages, or
+   other liability arising from the use of this software.
+
+Terms of Service: https://secretcarousel.com/terms
+Privacy Policy: https://secretcarousel.com/privacy
+
+"SecretCarousel" is a trademark of Tyga.Cloud Ltd.
